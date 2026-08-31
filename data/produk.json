@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "title": "Cincin Silver Elegan",
+    "price": 85000,
+    "description": "Cincin silver dengan desain minimalis dan elegan.",
+    "category": "cincin",
+    "image": "https://images.unsplash.com/photo-1605100804763-247f67b3557e",
+    "rating": 4.8
+  },
+  {
+    "id": 2,
+    "title": "Cincin Gold Premium",
+    "price": 125000,
+    "description": "Cincin berlapis emas dengan tampilan mewah.",
+    "category": "cincin",
+    "image": "https://images.unsplash.com/photo-1617038220319-276d3cfab638",
+    "rating": 4.9
+  },
+  {
+    "id": 3,
+    "title": "kaos brand trifting ",
+    "price": 99000,
+    "description": "kaos dengan brand ternama",
+    "category": "cincin",
+    "image": "https://images.unsplash.com/photo-1512436991641-6745cdb1723f",
+    "rating": 4.7
+  },
+  {
+    "id": 4,
+    "title": "Jam Tangan Rose Gold",
+    "price": 150000,
+    "description": "Jam tangan rose gold dengan tampilan mewah.",
+    "category": "kalung",
+    "image": "https://images.unsplash.com/photo-1490367532201-b9bc1dc483f6",
+    "rating": 5.0
+  },
+  {
+    "id": 5,
+    "title": "Cincin Berlian Mini",
+    "price": 110000,
+    "description": "Cincin dengan aksen berlian mini yang berkilau.",
+    "category": "cincin",
+    "image": "https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0",
+    "rating": 4.8
+  },
+  {
+    "id": 6,
+    "title": "Kalung Silver Chain",
+    "price": 95000,
+    "description": "Kalung rantai silver cocok untuk segala gaya.",
+    "category": "kalung",
+    "image": "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338",
+    "rating": 4.7
+  },
+  {
+    "id": 7,
+    "title": "Kalung Gold Luxury",
+    "price": 145000,
+    "description": "Kalung emas dengan desain premium dan modern.",
+    "category": "kalung",
+    "image": "https://images.unsplash.com/photo-1611652022419-a9419f74343d",
+    "rating": 4.9
+  },
+  {
+    "id": 8,
+    "title": "Kalung Pearl Classic",
+    "price": 135000,
+    "description": "Kalung mutiara klasik yang elegan.",
+    "category": "kalung",
+    "image": "https://images.unsplash.com/photo-1599643477877-530eb83abc8e",
+    "rating": 4.8
+  },
+  {
+    "id": 9,
+    "title": "Jam Tangan Classic Black",
+    "price": 275000,
+    "description": "Jam tangan hitam dengan desain klasik.",
+    "category": "jam tangan",
+    "image": "https://images.unsplash.com/photo-1523170335258-f5ed11844a49",
+    "rating": 4.9
+  },
+  {
+    "id": 10,
+    "title": "Jam Tangan Silver Chrono",
+    "price": 320000,
+    "description": "Jam tangan silver dengan fitur chronograph.",
+    "category": "jam tangan",
+    "image": "https://images.unsplash.com/photo-1547996160-81dfa63595aa",
+    "rating": 4.8
+  },
+  {
+    "id": 11,
+    "title": "Jam Tangan Leather Brown",
+    "price": 295000,
+    "description": "Jam tangan dengan strap kulit cokelat premium.",
+    "category": "jam tangan",
+    "image": "https://images.unsplash.com/photo-1434056886845-dac89ffe9b56",
+    "rating": 4.7
+  },
+  {
+    "id": 12,
+    "title": "Jam Tangan Rose Gold",
+    "price": 350000,
+    "description": "Jam tangan rose gold dengan tampilan mewah.",
+    "category": "jam tangan",
+    "image": "https://images.unsplash.com/photo-1524805444758-089113d48a6d",
+    "rating": 5.0
+  }
+]

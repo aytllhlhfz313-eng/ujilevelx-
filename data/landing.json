@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "title": "Cincin Emas Elegan",
+    "price": 250000,
+    "description": "Cincin emas dengan desain elegan dan mewah untuk berbagai acara.",
+    "category": "cincin",
+    "image": "https://images.unsplash.com/photo-1605100804763-247f67b3557e",
+    "rating": 4.8
+  },
+  {
+    "id": 2,
+    "title": "Cincin Silver Premium",
+    "price": 180000,
+    "description": "Cincin silver premium dengan desain modern dan nyaman digunakan.",
+    "category": "cincin",
+    "image": "https://images.unsplash.com/photo-1617038260897-41a1f14a8ca5",
+    "rating": 4.7
+  },
+  {
+    "id": 3,
+    "title": "Kalung Liontin Mutiara",
+    "price": 320000,
+    "description": "Kalung cantik dengan liontin mutiara yang elegan dan berkelas.",
+    "category": "kalung",
+    "image": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f",
+    "rating": 4.9
+  },
+  {
+    "id": 4,
+    "title": "Kalung Silver Minimalis",
+    "price": 210000,
+    "description": "Kalung silver dengan desain minimalis yang cocok untuk sehari-hari.",
+    "category": "kalung",
+    "image": "https://images.unsplash.com/photo-1611652022419-a9419f74343d",
+    "rating": 4.8
+  },
+  {
+    "id": 5,
+    "title": "Jam Tangan Chronograph",
+    "price": 750000,
+    "description": "Jam tangan chronograph premium dengan tampilan sporty dan elegan.",
+    "category": "jam tangan",
+    "image": "https://images.unsplash.com/photo-1523170335258-f5ed11844a49",
+    "rating": 4.9
+  },
+  {
+    "id": 6,
+    "title": "Jam Tangan Classic Gold",
+    "price": 890000,
+    "description": "Jam tangan klasik berwarna emas dengan desain mewah dan eksklusif.",
+    "category": "jam tangan",
+    "image": "https://images.unsplash.com/photo-1434056886845-dac89ffe9b56",
+    "rating": 4.8
+  }
+]

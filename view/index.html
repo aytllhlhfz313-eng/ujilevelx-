@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luxorious</title>
+
+    <link rel="stylesheet" href="../src/output.css" />
+    <script src="https://unpkg.com/feather-icons"></script>
+  </head>
+
+  <body class="bg-[#F8F5F0] font-sans overflow-x-hidden scroll-smooth">
+    <!-- Navbar -->
+    <nav
+      class="fixed top-0 left-0 w-full bg-white/90 backdrop-blur-md border-b z-50"
+    >
+      <div
+        class="max-w-7xl mx-auto px-8 py-4 flex items-center justify-between"
+      >
+        <!-- Logo -->
+        <h1 class="text-2xl font-black">Luxorious</h1>
+
+        <!-- Menu -->
+        <ul class="hidden md:flex items-center gap-8 font-medium">
+          <li>
+            <a href="#home" class="hover:text-yellow-600 transition"> Home </a>
+          </li>
+
+          <li>
+            <a href="#kategori" class="hover:text-yellow-600 transition">
+              Kategori
+            </a>
+          </li>
+
+          <li>
+            <a href="#about" class="hover:text-yellow-600 transition">
+              About Us
+            </a>
+          </li>
+
+          <li>
+            <a href="#contact" class="hover:text-yellow-600 transition">
+              Contact
+            </a>
+          </li>
+        </ul>
+
+        <!-- Button -->
+        <a
+          href="login.html"
+          class="bg-black text-white px-5 py-2 rounded-xl hover:bg-yellow-600 transition"
+        >
+          Login
+        </a>
+      </div>
+    </nav>
+
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+    </style>
+
+    <!-- Hero -->
+    <section class="max-w-7xl mx-auto px-8 pt-40 pb-24" id="home">
+      <div class="grid lg:grid-cols-2 gap-14 items-center">
+        <div>
+          <span
+            class="bg-yellow-100 text-yellow-700 px-4 py-2 rounded-full text-sm font-semibold"
+          >
+            Premium Accessories
+          </span>
+
+          <h1 class="text-5xl lg:text-6xl font-black mt-6 leading-tight">
+            Tampil Lebih
+            <span class="text-yellow-600"> Elegan </span>
+            Dengan Aksesoris Premium
+          </h1>
+
+          <p class="text-gray-500 text-lg mt-6 leading-relaxed">
+            Temukan koleksi cincin, kalung, dan jam tangan terbaik dengan desain
+            modern dan kualitas premium.
+          </p>
+
+          <div class="flex flex-wrap gap-4 mt-8">
+            <a
+              href="register.html"
+              class="group bg-black text-white px-8 py-4 rounded-2xl font-semibold flex items-center gap-2 hover:scale-105 transition"
+            >
+              Mulai Belanja
+
+              <i
+                data-feather="arrow-right"
+                class="w-5 h-5 group-hover:translate-x-1 transition"
+              >
+              </i>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <img
+            src="https://i.pinimg.com/1200x/e2/8a/34/e28a34878a79ccf35ab5d805dd93da58.jpg"
+            class="w-full h-[500px] object-cover rounded-[40px] shadow-2xl"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section class="max-w-6xl mx-auto px-8 py-20" id="about">
+      <h1 class="text-4xl font-bold text-center mb-12">
+        Tentang Luxora Accessories
+      </h1>
+
+      <div class="bg-white rounded-3xl shadow-md p-8 mb-8">
+        <h2 class="text-2xl font-bold mb-4">Tentang Kami</h2>
+
+        <p class="text-gray-600 leading-relaxed">
+          Luxora Accessories adalah toko aksesoris yang menyediakan berbagai
+          produk fashion berkualitas seperti cincin, kalung, dan jam tangan
+          dengan desain modern dan elegan. Kami berkomitmen untuk memberikan
+          produk terbaik yang dapat meningkatkan kepercayaan diri pelanggan.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="bg-white rounded-3xl shadow-md p-8">
+          <h2 class="text-2xl font-bold mb-4">Visi</h2>
+
+          <p class="text-gray-600">
+            Menjadi toko aksesoris terpercaya yang menyediakan produk
+            berkualitas tinggi dan pelayanan terbaik bagi pelanggan.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-3xl shadow-md p-8">
+          <h2 class="text-2xl font-bold mb-4">Misi</h2>
+
+          <ul class="list-disc ml-5 text-gray-600 space-y-2">
+            <li>Menyediakan aksesoris berkualitas.</li>
+            <li>Menghadirkan produk sesuai tren fashion.</li>
+            <li>Memberikan pelayanan terbaik.</li>
+            <li>Menjaga kepuasan pelanggan.</li>
+            <li>Mengembangkan layanan digital.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-3xl shadow-md p-8 mt-8">
+        <h2 class="text-2xl font-bold mb-4">Tujuan</h2>
+
+        <ul class="list-disc ml-5 text-gray-600 space-y-2">
+          <li>Memenuhi kebutuhan aksesoris fashion pelanggan.</li>
+          <li>Memberikan kemudahan berbelanja online.</li>
+          <li>Meningkatkan kepuasan pelanggan.</li>
+          <li>Menjadi pilihan utama dalam pembelian aksesoris.</li>
+          <li>Membangun kepercayaan melalui kualitas dan pelayanan.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Kategori -->
+    <section class="max-w-7xl mx-auto px-8 py-20" id="kategori">
+      <div class="text-center mb-12">
+        <h2 class="text-4xl font-bold">Kategori Produk</h2>
+
+        <p class="text-gray-500 mt-3">
+          Pilihan aksesoris favorit untuk melengkapi gaya Anda
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <div
+          class="bg-white p-6 rounded-3xl shadow hover:-translate-y-2 transition"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1605100804763-247f67b3557e"
+            class="w-full h-60 object-cover rounded-2xl"
+          />
+
+          <h3 class="font-bold text-xl mt-5">Cincin</h3>
+        </div>
+
+        <div
+          class="bg-white p-6 rounded-3xl shadow hover:-translate-y-2 transition"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f"
+            class="w-full h-60 object-cover rounded-2xl"
+          />
+
+          <h3 class="font-bold text-xl mt-5">Kalung</h3>
+        </div>
+
+        <div
+          class="bg-white p-6 rounded-3xl shadow hover:-translate-y-2 transition"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49"
+            class="w-full h-60 object-cover rounded-2xl"
+          />
+
+          <h3 class="font-bold text-xl mt-5">Jam Tangan</h3>
+        </div>
+      </div>
+    </section>
+
+    <section class="max-w-7xl mx-auto px-8 py-20" id="produk">
+      <div class="text-center mb-12">
+        <h2 class="text-4xl font-bold">Produk Unggulan</h2>
+
+        <p class="text-gray-500 mt-3">
+          Koleksi aksesoris pilihan dengan kualitas premium
+        </p>
+      </div>
+
+      <div
+        id="produk-container"
+        class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8"
+      ></div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-black text-white mt-20">
+      <div class="max-w-7xl mx-auto px-8 py-12">
+        <div class="grid md:grid-cols-3 gap-10">
+          <!-- Brand -->
+          <div>
+            <h2 class="text-3xl font-black">Luxora Accessories</h2>
+
+            <p class="text-gray-400 mt-4 leading-relaxed">
+              Menyediakan koleksi cincin, kalung, dan jam tangan premium dengan
+              desain elegan dan modern.
+            </p>
+          </div>
+
+          <!-- Quick Link -->
+          <div>
+            <h3 class="text-xl font-bold mb-4">Menu</h3>
+
+            <ul class="space-y-3 text-gray-400">
+              <li>
+                <a href="#home" class="hover:text-yellow-400 transition">
+                  Home
+                </a>
+              </li>
+
+              <li>
+                <a href="#kategori" class="hover:text-yellow-400 transition">
+                  Kategori
+                </a>
+              </li>
+
+              <li>
+                <a href="#about" class="hover:text-yellow-400 transition">
+                  About Us
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Contact -->
+          <div>
+            <h3 class="text-xl font-bold mb-4">Follow Us</h3>
+
+            <div class="flex gap-4">
+              <a
+                href="#"
+                class="bg-white/10 p-3 rounded-full hover:bg-yellow-500 hover:text-black transition"
+              >
+                <i data-feather="instagram"></i>
+              </a>
+
+              <a
+                href="#"
+                class="bg-white/10 p-3 rounded-full hover:bg-yellow-500 hover:text-black transition"
+              >
+                <i data-feather="facebook"></i>
+              </a>
+
+              <a
+                href="#"
+                class="bg-white/10 p-3 rounded-full hover:bg-yellow-500 hover:text-black transition"
+              >
+                <i data-feather="twitter"></i>
+              </a>
+
+              <a
+                href="#"
+                class="bg-white/10 p-3 rounded-full hover:bg-yellow-500 hover:text-black transition"
+              >
+                <i data-feather="youtube"></i>
+              </a>
+            </div>
+
+            <p class="text-gray-400 mt-6">Email: luxora@gmail.com</p>
+
+            <p class="text-gray-400">Telp: +62 812 3456 7890</p>
+          </div>
+        </div>
+
+        <div
+          class="border-t border-gray-800 mt-10 pt-6 text-center text-gray-500"
+        >
+          © 2026 Luxora Accessories. All Rights Reserved.
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      feather.replace();
+    </script>
+
+    <script src="../script/script.js"></script>
+  </body>
+</html>
